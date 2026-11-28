@@ -24,8 +24,8 @@ Each app is native SwiftUI, in English and German, light and dark:
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ares-Empire/Arestoteles"><img src="https://raw.githubusercontent.com/Ares-Empire/Arestoteles/main/docs/images/banner.png" alt="The Arestoteles iPhone app on a made-up vault"></a>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Ares-Empire/Arestoteles"><img src="https://raw.githubusercontent.com/Ares-Empire/Arestoteles/main/docs/images/banner.png" alt="The Arestoteles iPhone app on a made-up vault" width="50%"></a>
       <h3><a href="https://github.com/Ares-Empire/Arestoteles">Arestoteles</a></h3>
       The server of the Arestoteles app: an Obsidian vault indexed, searched by meaning and edited by the vault's own
       rules.
