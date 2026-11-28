@@ -6,7 +6,7 @@ Five iPhone apps and the servers behind them. **Aresium** sorts spending from yo
 runs searches for flats, things for sale and prices, **Arestoteles** keeps a knowledge map searched by meaning,
 **Aresus** watches the server and the machines, and the **Ares Empire** hub holds the shared account and the overview.
 Each app is native SwiftUI, in English and German, light and dark:
-[the apps on patrikbreeck.com](https://patrikbreeck.com/en/apps/).
+[the apps in the Ares Empire demo](https://www.ares-empire.de/demo).
 
 <table>
   <tr>
@@ -24,16 +24,11 @@ Each app is native SwiftUI, in English and German, light and dark:
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ares-Empire/Arestoteles"><img src="https://raw.githubusercontent.com/Ares-Empire/Arestoteles/main/docs/images/banner.png" alt="The Arestoteles iPhone app on a made-up vault"></a>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Ares-Empire/Arestoteles"><img src="https://raw.githubusercontent.com/Ares-Empire/Arestoteles/main/docs/images/banner.png" alt="The Arestoteles iPhone app on a made-up vault" width="50%"></a>
       <h3><a href="https://github.com/Ares-Empire/Arestoteles">Arestoteles</a></h3>
       The server of the Arestoteles app: an Obsidian vault indexed, searched by meaning and edited by the vault's own
       rules.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Ares-Empire/ares"><img src="https://raw.githubusercontent.com/Ares-Empire/ares/main/docs/images/banner.png" alt="patrikbreeck.com in its three looks"></a>
-      <h3><a href="https://github.com/Ares-Empire/ares">patrikbreeck.com</a></h3>
-      A hand-built static site in English and German, in three looks, with pixel companions walking on the page.
     </td>
   </tr>
 </table>
@@ -42,5 +37,4 @@ Each app is native SwiftUI, in English and German, light and dark:
 **[AresOS](https://github.com/Ares-Empire/AresOS)** is in development: Linux that starts straight into a Minecraft
 world, where apps open from the game.
 
-<sub>The code is free for non-commercial use under the PolyForm Noncommercial License 1.0.0; patrikbreeck.com's
-code is not licensed for reuse. Questions and commercial use: <a href="https://www.ares-empire.de/contact">ares-empire.de/contact</a>.</sub>
+<sub>The code is free for non-commercial use under the PolyForm Noncommercial License 1.0.0. Questions and commercial use: <a href="https://www.ares-empire.de/contact">ares-empire.de/contact</a>.</sub>
